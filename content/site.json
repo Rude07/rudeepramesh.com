@@ -1,30 +1,9 @@
 {
-  "contact": {
-    "headingLine1": "Let's make",
-    "headingLine2": "something",
-    "headingAccent": "cinematic.",
-    "background": {
-      "image": "/images/uploads/contact-blue-hour.webp",
-      "darkness": "medium",
-      "position": "right"
-    },
-    "links": [
-      {
-        "label": "Email",
-        "value": "rudeep.ramesh0007@gmail.com",
-        "href": "mailto:rudeep.ramesh0007@gmail.com"
-      },
-      {
-        "label": "LinkedIn",
-        "value": "in/rudeep-ramesh",
-        "href": "https://linkedin.com/in/rudeep-ramesh"
-      },
-      {
-        "label": "Instagram",
-        "value": "@rudeep_ramesh",
-        "href": "https://www.instagram.com/rudeep_ramesh/"
-      }
-    ]
+  "seo": {
+    "title": "Rudeep Ramesh M V — Motion Designer & Video Producer",
+    "description": "Rudeep Ramesh M V is a motion designer and video producer at Eaton Business School, based in Kannur, Kerala. 6+ years across direction, camera, editing and motion graphics.",
+    "canonical": "https://rudeepramesh.com",
+    "ogImage": "assets/rudeep.jpg"
   },
   "schema": {
     "locality": "Kannur",
@@ -50,11 +29,34 @@
       "https://www.facebook.com/rudeep.ramesh/",
       "https://www.behance.net/rudeepramesh",
       "https://contra.com/rudeep_ramesh_murcdg0l",
-      "https://www.wikidata.org/wiki/Q140529906"
+      "https://www.wikidata.org/wiki/Q140529906",
+      "https://www.instagram.com/invites/contact/?utm_content=jioxua9&fqnt=1we7azpx8nh9g"
     ],
     "jobTitle": "Motion Designer",
     "email": "rudeep.ramesh0007@gmail.com",
     "description": "Rudeep Ramesh M V is a motion designer and video producer at Eaton Business School in Coimbatore, based in Kannur, Kerala, India."
+  },
+  "theme": {
+    "accent": "#242de8",
+    "filmGrain": true
+  },
+  "nav": {
+    "name": "RUDEEP RAMESH",
+    "suffix": "Portfolio"
+  },
+  "hero": {
+    "role": "Motion Designer / Video Producer",
+    "firstName": "Rudeep",
+    "lastName": "Ramesh",
+    "tagline": "6+ years of direction, camera, lighting, editing and motion graphics. Cinematic films for education, retail, manufacturing and corporate brands.",
+    "image": "",
+    "reel": {
+      "enabled": true,
+      "video": "/images/uploads/bg-showreel.mp4",
+      "poster": "/images/uploads/firefly_gemini-flash_full-colour-dim-blue-hour-light-through-the-window-deep-navy-shadows-a-faint-warm-517607.png",
+      "link": "#work",
+      "stills": []
+    }
   },
   "marquee": [
     "Direction",
@@ -65,114 +67,7 @@
     "Ad Films",
     "Generative AI"
   ],
-  "skills": {
-    "topline": [
-      "Premiere Pro",
-      "After Effects",
-      "Photoshop",
-      "Illustrator",
-      "DaVinci Resolve"
-    ],
-    "groups": [
-      {
-        "title": "Video Production",
-        "items": [
-          "Pre-production",
-          "Direction",
-          "Camera Operation",
-          "Lighting",
-          "Storyboarding",
-          "Sound Design"
-        ]
-      },
-      {
-        "title": "Motion & Design",
-        "items": [
-          "Motion Graphics",
-          "2D & 3D Animation",
-          "Graphic Design",
-          "Logo Design",
-          "Title Sequences"
-        ]
-      },
-      {
-        "title": "Editing & Color",
-        "items": [
-          "Color Grading",
-          "Color Correction",
-          "Photo Retouching",
-          "Photo Manipulation"
-        ]
-      }
-    ],
-    "aiTitle": "Generative AI",
-    "aiTools": [
-      "Google Veo",
-      "Runway",
-      "Kling",
-      "Midjourney",
-      "Adobe Firefly",
-      "ElevenLabs",
-      "Artlist",
-      "Claude"
-    ]
-  },
-  "nav": {
-    "name": "RUDEEP RAMESH",
-    "suffix": "Portfolio"
-  },
   "brandsLabel": "Trusted by teams & brands",
-  "theme": {
-    "accent": "#242de8",
-    "filmGrain": true
-  },
-  "experience": [
-    {
-      "period": "FEB 2026 - NOW",
-      "location": "Coimbatore",
-      "role": "Motion Designer",
-      "org": "at Eaton Business School",
-      "desc": "Testimonial films, promotional films and motion-graphics packages for an international DBA/EMBA audience. Cinematic campaign content built with Google Veo and After Effects, plus reusable brand-aligned motion systems.",
-      "linkLabel": "FEATURED ON EBS TEAM PAGE",
-      "linkHref": "https://ebsedu.org/in/marketing-operations/"
-    },
-    {
-      "period": "AUG 2023 - JAN 2026",
-      "location": "Kannur",
-      "role": "Motion Designer",
-      "org": "at ABC Group India",
-      "desc": "Directed ad films and produced 150+ short-form pieces end-to-end across education, food, retail and manufacturing, with +40% engagement, +25% brand recognition. Taught video production and editing at ABCADEMY.",
-      "linkLabel": "",
-      "linkHref": ""
-    },
-    {
-      "period": "2022 - 2023",
-      "location": "Kochi",
-      "role": "Video Editor",
-      "org": "at TALROP · Steyp",
-      "desc": "Produced 100+ social-media videos and educational content for one of Kerala's leading EdTech companies.",
-      "linkLabel": "",
-      "linkHref": ""
-    },
-    {
-      "period": "2020 - 2021",
-      "location": "Kannur",
-      "role": "Video Editor",
-      "org": "at InfoM News",
-      "desc": "Edited social-media news videos across multiple platforms under tight daily deadlines.",
-      "linkLabel": "",
-      "linkHref": ""
-    },
-    {
-      "period": "2019 - 2021",
-      "location": "Kannur",
-      "role": "Creative Director / Editor",
-      "org": "at Mirror One Productions",
-      "desc": "Directed creative production from concept development through final delivery, aligning creative vision with client and business goals.",
-      "linkLabel": "",
-      "linkHref": ""
-    }
-  ],
   "brands": [
     {
       "name": "Eaton Business School",
@@ -263,25 +158,6 @@
       "logo": "/images/uploads/infom.png"
     }
   ],
-  "about": {
-    "portrait": "assets/rudeep.jpg",
-    "captionName": "Rudeep Ramesh",
-    "captionLocation": " / Kannur",
-    "bio": "I'm a motion designer and video producer with <span style=\"color:var(--ac);\">6+ years</span> across the full production pipeline, from pre-production and direction to camera, lighting, editing and <span style=\"color:var(--ac);\">motion graphics</span>. I build cinematic content for education, retail, manufacturing and corporate brands.",
-    "basedIn": "Kannur, Kerala, India",
-    "languages": "English · Malayalam · Hindi · Tamil",
-    "also": "Scriptwriting · Direction · Acting · Music",
-    "stats": [
-      {
-        "value": "250+",
-        "label": "Pieces produced"
-      },
-      {
-        "value": "+40%",
-        "label": "Engagement lift"
-      }
-    ]
-  },
   "featured": {
     "title": "Aantharam",
     "subtitle": "- Short Film",
@@ -485,28 +361,158 @@
       "thumb": "assets/thumbs/product-motion-2.jpg"
     }
   ],
-  "hero": {
-    "role": "Motion Designer / Video Producer",
-    "firstName": "Rudeep",
-    "lastName": "Ramesh",
-    "tagline": "6+ years of direction, camera, lighting, editing and motion graphics. Cinematic films for education, retail, manufacturing and corporate brands.",
-    "image": "",
-    "reel": {
-      "enabled": true,
-      "video": "/images/uploads/bg-showreel.mp4",
-      "poster": "/images/uploads/firefly_gemini-flash_full-colour-dim-blue-hour-light-through-the-window-deep-navy-shadows-a-faint-warm-517607.png",
-      "link": "#work",
-      "stills": []
+  "about": {
+    "portrait": "assets/rudeep.jpg",
+    "captionName": "Rudeep Ramesh",
+    "captionLocation": " / Kannur",
+    "bio": "I'm a motion designer and video producer with <span style=\"color:var(--ac);\">6+ years</span> across the full production pipeline, from pre-production and direction to camera, lighting, editing and <span style=\"color:var(--ac);\">motion graphics</span>. I build cinematic content for education, retail, manufacturing and corporate brands.",
+    "basedIn": "Kannur, Kerala, India",
+    "languages": "English · Malayalam · Hindi · Tamil",
+    "also": "Scriptwriting · Direction · Acting · Music",
+    "stats": [
+      {
+        "value": "250+",
+        "label": "Pieces produced"
+      },
+      {
+        "value": "+40%",
+        "label": "Engagement lift"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "period": "FEB 2026 - NOW",
+      "location": "Coimbatore",
+      "role": "Motion Designer",
+      "org": "at Eaton Business School",
+      "desc": "Testimonial films, promotional films and motion-graphics packages for an international DBA/EMBA audience. Cinematic campaign content built with Google Veo and After Effects, plus reusable brand-aligned motion systems.",
+      "linkLabel": "FEATURED ON EBS TEAM PAGE",
+      "linkHref": "https://ebsedu.org/in/marketing-operations/"
+    },
+    {
+      "period": "AUG 2023 - JAN 2026",
+      "location": "Kannur",
+      "role": "Motion Designer",
+      "org": "at ABC Group India",
+      "desc": "Directed ad films and produced 150+ short-form pieces end-to-end across education, food, retail and manufacturing, with +40% engagement, +25% brand recognition. Taught video production and editing at ABCADEMY.",
+      "linkLabel": "",
+      "linkHref": ""
+    },
+    {
+      "period": "2022 - 2023",
+      "location": "Kochi",
+      "role": "Video Editor",
+      "org": "at TALROP · Steyp",
+      "desc": "Produced 100+ social-media videos and educational content for one of Kerala's leading EdTech companies.",
+      "linkLabel": "",
+      "linkHref": ""
+    },
+    {
+      "period": "2020 - 2021",
+      "location": "Kannur",
+      "role": "Video Editor",
+      "org": "at InfoM News",
+      "desc": "Edited social-media news videos across multiple platforms under tight daily deadlines.",
+      "linkLabel": "",
+      "linkHref": ""
+    },
+    {
+      "period": "2019 - 2021",
+      "location": "Kannur",
+      "role": "Creative Director / Editor",
+      "org": "at Mirror One Productions",
+      "desc": "Directed creative production from concept development through final delivery, aligning creative vision with client and business goals.",
+      "linkLabel": "",
+      "linkHref": ""
     }
+  ],
+  "skills": {
+    "topline": [
+      "Premiere Pro",
+      "After Effects",
+      "Photoshop",
+      "Illustrator",
+      "DaVinci Resolve"
+    ],
+    "groups": [
+      {
+        "title": "Video Production",
+        "items": [
+          "Pre-production",
+          "Direction",
+          "Camera Operation",
+          "Lighting",
+          "Storyboarding",
+          "Sound Design"
+        ]
+      },
+      {
+        "title": "Motion & Design",
+        "items": [
+          "Motion Graphics",
+          "2D & 3D Animation",
+          "Graphic Design",
+          "Logo Design",
+          "Title Sequences"
+        ]
+      },
+      {
+        "title": "Editing & Color",
+        "items": [
+          "Color Grading",
+          "Color Correction",
+          "Photo Retouching",
+          "Photo Manipulation"
+        ]
+      }
+    ],
+    "aiTitle": "Generative AI",
+    "aiTools": [
+      "Google Veo",
+      "Runway",
+      "Kling",
+      "Midjourney",
+      "Adobe Firefly",
+      "ElevenLabs",
+      "Artlist",
+      "Claude"
+    ]
+  },
+  "contact": {
+    "headingLine1": "Let's make",
+    "headingLine2": "something",
+    "headingAccent": "cinematic.",
+    "background": {
+      "image": "/images/uploads/contact-blue-hour.webp",
+      "darkness": "medium",
+      "position": "right"
+    },
+    "links": [
+      {
+        "label": "Email",
+        "value": "rudeep.ramesh0007@gmail.com",
+        "href": "mailto:rudeep.ramesh0007@gmail.com"
+      },
+      {
+        "label": "LinkedIn",
+        "value": "in/rudeep-ramesh",
+        "href": "https://linkedin.com/in/rudeep-ramesh"
+      },
+      {
+        "label": "Instagram",
+        "value": "@rudeep_ramesh",
+        "href": "https://www.instagram.com/rudeep_ramesh/"
+      },
+      {
+        "label": "Singing",
+        "value": "@the.rude.voice",
+        "href": "https://www.instagram.com/invites/contact/?utm_content=jioxua9&fqnt=1we7azpx8nh9g"
+      }
+    ]
   },
   "footer": {
     "copyright": "© 2026 Rudeep Ramesh M V",
     "location": "Based in Kannur, Kerala. Available worldwide"
-  },
-  "seo": {
-    "title": "Rudeep Ramesh M V — Motion Designer & Video Producer",
-    "description": "Rudeep Ramesh M V is a motion designer and video producer at Eaton Business School, based in Kannur, Kerala. 6+ years across direction, camera, editing and motion graphics.",
-    "canonical": "https://rudeepramesh.com",
-    "ogImage": "assets/rudeep.jpg"
   }
 }
